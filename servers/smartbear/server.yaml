@@ -15,7 +15,7 @@ about:
 source:
   project: https://github.com/SmartBear/smartbear-mcp
   branch: main
-  commit: 46b43e73069b9614ee0bcf0082443758d3bf8aaa
+  commit: 5594346beda72fb4641a9e9599d3966d6f451def
 config:
   description: Configure the connection to SmartBear services
   secrets:
