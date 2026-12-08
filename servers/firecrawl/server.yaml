@@ -14,7 +14,7 @@ about:
   icon: https://avatars.githubusercontent.com/u/135057108?s=200&v=4
 source:
   project: https://github.com/firecrawl/firecrawl-mcp-server
-  commit: 6c6aed6039a9e27502ea3f240aa75bb1d68c716f
+  commit: ab5af9bb7b05d0a4bf2308334996bd2383d2e5ab
 config:
   description: Configure the connection to Firecrawl
   secrets:
